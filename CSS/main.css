@@ -87,4 +87,16 @@ footer {
  background-color: lightgrey
 }
 
+.buy {
+  border: none;
+  widtH: 50%;
+  margin: 0 auto;
+  margin: 20px;
+  border-radius: 10px;
+  padding: 20px 10px;
+  font-size: 1.3rem;
+}
 
+.buyBtnContainer {
+  justify-content: center;
+}
