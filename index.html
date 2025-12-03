@@ -20,28 +20,30 @@
 </nav>
 
 <main>
-<form class="w-25 mt-4 ms-3">
-  <div class="mb-3">
+<form id="form" class="w-25 mt-4 ms-3">
     <div class="mb-3">
     <label for="exampleInputPassword1" class="form-label">Image:</label>
-    <input type="file" class="form-control" id="files">
+    <input type="file" class="form-control" id="files" name="image">
   </div>
     <label for="exampleInputEmail1" class="form-label">Name:</label>
-    <input type="text" class="form-control" aria-describedby="emailHelp">
+    <input type="text" class="form-control" aria-describedby="emailHelp" name="name">
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Category:</label>
+    <input type="text" class="form-control" name="category">
   </div>
   <div class="mb-3">
-    <label for="exampleInputPassword1" class="form-label">Surname:</label>
-    <input type="text" class="form-control">
+    <label for="exampleInputPassword1" class="form-label">Price:</label>
+    <input type="text" class="form-control" name="price">
   </div>
   <div class="mb-3">
-    <label for="exampleInputPassword1" class="form-label">Activity:</label>
-    <input type="text" class="form-control">
+    <label for="exampleInputPassword1" class="form-label">Count:</label>
+    <input type="text" class="form-control" name="count">
   </div>
   <div class="mb-3">
-    <label for="exampleInputPassword1" class="form-label">Birth year:</label>
-    <input type="text" class="form-control"  id="password">
+    <label for="exampleInputPassword1" class="form-label">In stock:</label>
+    <input type="text" class="form-control" name="inStock">
   </div>
-  <button type="button" id="btn" class="btn btn-primary">Submit</button>
+  <button type="submit" id="btn" class="btn btn-primary">Submit</button>
 </form>
 
 
@@ -54,6 +56,6 @@
 
 
 
-<script src="./JS/index.js" type="module"></script>    
+<script src="index.js" type="module"></script>    
 </body>
 </html>

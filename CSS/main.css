@@ -100,3 +100,19 @@ footer {
 .buyBtnContainer {
   justify-content: center;
 }
+
+.buy {
+  background-color: lime;
+  transition: all 0.5s ease;
+  color: white; 
+}
+
+.buy:hover {
+  transform: scale(1.5);
+}
+
+.buy:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+  transform: scale(1);
+}
