@@ -97,12 +97,12 @@ function render() {
                 <p class="count">${objArr[i].count}</p>
                 </li>
                 <li class="card-info-container">
-                <p>Count:</p>
+                <p>in Stock:</p>
                 <p class="inStock">${objArr[i].inStock}</p>
                 </li>
                 <li class="card-info-container buyBtnContainer">
-                <button class="buy">Buy</button>
-                <button class="discount">Add 20% discount</button>
+                <button class="buy btn-card">Buy</button>
+                <button class="discount btn-card">Add 20% discount</button>
                 </li>
         </ul>
         </li>`;
@@ -130,3 +130,16 @@ function render() {
     container.innerHTML = li;
 }
 
+
+const item = new NewItem("Images/download.jfif", "Iphone 45Plus","phone","1099","12","Yes");
+         fetch('https://jsonplaceholder.typicode.com/posts',
+    {
+        method: "POST",
+        headers: {
+            "Content-Type" : 'application/json',
+        },
+        body: JSON.stringify(item)})
+          .then(res => res.json())
+          .then(() => {
+             objArr.push(item)
+             render()})

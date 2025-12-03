@@ -1,6 +1,13 @@
 * {
  font-family: "Questrial",
   sans-serif;
+ box-sizing: border-box;
+}
+
+form {
+  border: 5px solid white;
+  border-radius: 10px;
+  padding: 20px;
 }
 
 body {
@@ -23,6 +30,7 @@ main {
  justify-content: center;
  gap: 20px;
  position: relative;
+ margin-top: 50px;
 }
 
 .card {
@@ -33,7 +41,7 @@ main {
 .card > ul {
  display: grid;
  grid-template-columns: 1fr;
- grid-template-rows: 3fr repeat(4, 1fr);
+ grid-template-rows: 3fr repeat(5, 1fr);
  height: 100%;
 }
 
@@ -75,7 +83,7 @@ i{
 }
 
 .image { 
- border-radius: 50%;
+ border-radius: 10%;
  width: 130px;
  height: 130px;
  object-fit: cover;
@@ -87,24 +95,31 @@ footer {
  background-color: lightgrey
 }
 
-.buy {
-  border: none;
-  widtH: 50%;
-  margin: 0 auto;
-  margin: 20px;
-  border-radius: 10px;
-  padding: 20px 10px;
-  font-size: 1.3rem;
-}
 
-.buyBtnContainer {
-  justify-content: center;
-}
 
 .buy {
   background-color: lime;
   transition: all 0.5s ease;
   color: white; 
+}
+
+.btn-card {
+  border: none;
+  widtH: 50%;
+  margin: 0 auto;
+  padding: 20px 10px;
+  margin: 20px;
+  border-radius: 10px;
+  font-size: 1.3rem;
+}
+
+.discount {
+  border: 1px solid black;
+  font-size: 0.8rem;
+}
+
+.buyBtnContainer {
+  justify-content: center;
 }
 
 .buy:hover {
